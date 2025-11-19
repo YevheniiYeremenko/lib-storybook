@@ -1,0 +1,131 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border-color 0.2s;
+  background: #fff;
+}
+
+.label {
+  font-size: 14px;
+}
+
+.inputWrapper {
+  display: flex;
+}
+
+.inputButtons {
+  display: flex;
+  gap: 2px;
+  padding: 4px;
+  align-items: center;
+  justify-content: center;
+  border-left: 1px solid #ccc;
+}
+
+.input {
+  flex: 1;
+  border: 0;
+  padding: 8px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
+
+.input[type="number"]::-webkit-outer-spin-button,
+.input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.input.error {
+  border-color: oklch(51.4% 0.222 16.935);
+}
+
+.numberControls {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  width: 16px;
+}
+
+.numberButton {
+  width: 16px;
+  height: 12px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 8px;
+  font-weight: bold;
+  color: #666;
+  transition: all 0.3s;
+  user-select: none;
+  padding: 0;
+}
+
+.numberButton:hover {
+  color: #000;
+}
+
+.numberButton:active {
+  background-color: #ccc;
+  border-radius: 2px;
+}
+
+.numberButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.passwordToggle {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.clearButton {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  width: 20px;
+  height: 100%;
+  stroke: #666;
+  stroke-width: 5;
+  stroke-linecap: round;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s;
+}
+
+.clearButton svg {
+  width: 100%;
+  height: 100%;
+  stroke: #666;
+  stroke-width: 3;
+  stroke-linecap: round;
+  transition: stroke 0.2s;
+}
+
+.clearButton:hover svg {
+  stroke: #333;
+}
+
+.errorMessage {
+  color: oklch(51.4% 0.222 16.935);
+  font-size: 12px;
+}

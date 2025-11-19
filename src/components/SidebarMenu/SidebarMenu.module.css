@@ -1,0 +1,101 @@
+.menuItem {
+  padding: 2px 0;
+}
+
+.menuButton {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  display: block;
+  width: 100%;
+  padding: 12px 16px;
+  margin: 0;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  text-align: left;
+  color: white;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.menuButton::after {
+  content: "▸";
+  font-size: 28px;
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: transform 0.2s ease;
+}
+
+.menuButton.open::after {
+  transform: translateY(-50%) rotate(90deg);
+}
+
+.menuLink,
+.menuLabel {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  display: block;
+  max-width: 100%;
+  padding: 12px 16px;
+  margin: 0;
+  border: none;
+  background: transparent;
+  text-align: left;
+  text-decoration: none;
+  color: white;
+  transition: all 0.2s ease;
+  border-radius: 8px;
+}
+
+.menuButton:hover,
+.menuLink:hover {
+  background: rgba(30, 26, 77, 0.6);
+}
+
+.menuButton:active,
+.menuLink:active {
+  background: #e5e7eb;
+}
+
+.submenu {
+  border-left: 2px solid #e5e7eb;
+  margin-left: 16px;
+  padding-left: 8px;
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: opacity 0.3s ease, max-height 0.3s ease;
+}
+
+.submenu.open {
+  opacity: 1;
+  max-height: 500px;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 320px;
+  height: 100vh;
+  background: rgb(3, 7, 18);
+  box-shadow: -8px 0 16px rgba(3, 7, 18, 0.1);
+  transform: translateX(0);
+  transition: transform 0.2s ease;
+  padding: 24px 16px 16px;
+  overflow-y: auto;
+}
+
+.sidebar.closed {
+  transform: translateX(100%);
+}
